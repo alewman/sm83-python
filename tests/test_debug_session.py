@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """DebugSession: stepping, breakpoints, watchpoints on every kind of cycle, history, limits."""
 
 import pytest

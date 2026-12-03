@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Run a ROM on Gekkio's VHDL SM83 and write its per-M-cycle bus rows (validation.md rung 5).
 
 Must run under the hdl venv's interpreter with GHDL on PATH; scripts/die_run.py does that:

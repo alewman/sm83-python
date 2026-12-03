@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 2: blargg ``cpu_instrs`` 01 and 03-11 in the minimal harness.
 
 Hardware-verified tier: blargg's CRCs come from his devcart runs on real consoles. The ROMs

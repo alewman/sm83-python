@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Behaviour the corpora cannot reach: dispatch, HALT, EI/DI, STOP, the holes, $FFFF.
 
 Every expectation cites the document item it comes from (docs/timing.md, docs/start-here.md,

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Readable, pure-Python Sharp SM83 (Game Boy CPU) instruction-core reference implementation."""
 
 from sm83_python.cpu import (

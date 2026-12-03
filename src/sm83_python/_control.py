@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Control flow and processor state: JP, JR, CALL, RET, RST, DI, EI, NOP, HALT, STOP.
 
 The 11 unused opcodes also live here: they lock the CPU, which never fetches again (U3).

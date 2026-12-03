@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Public SM83 CPU API.
 
 The host owns memory and every device. It passes ``read_byte(address)``,

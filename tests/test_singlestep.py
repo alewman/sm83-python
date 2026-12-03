@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 1: SingleStepTests sm83, 498 files x 1,000 cases (validation.md).
 
 Emulator-derived: a detector with high volume, not a judge. The quick sample runs the first

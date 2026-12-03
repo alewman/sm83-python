@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 3: the Mooneye board-free subset in the minimal harness.
 
 Hardware-verified tier: every ROM names the consoles it was verified on (DMG ... AGS). Pass is

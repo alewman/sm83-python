@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Readability contract for the instruction core, enforced the way correctness is.
 
 The core is a reference, so every opcode handler must be findable by the mnemonic an SM83

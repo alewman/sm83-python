@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 5: the core against Gekkio's die-traced VHDL SM83, end to end.
 
 Slow: each runs a simulator. They skip when the simulator is not built (``python

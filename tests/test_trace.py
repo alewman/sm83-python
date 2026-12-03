@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """JSON Lines traces: round trip, strict validation, external producers, divergence."""
 
 import io

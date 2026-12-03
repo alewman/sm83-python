@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Registers, the bus, and the shape of ``step()``: fetch, interrupt dispatch, HALT.
 
 The bus contract (docs/handoff-brief.md "The bus contract"): every M-cycle is one callback,

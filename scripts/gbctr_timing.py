@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Extract GBCTR's per-M-cycle instruction timing tables into JSON.
 
 Gekkio's *Game Boy: Complete Technical Reference* keeps, for every instruction

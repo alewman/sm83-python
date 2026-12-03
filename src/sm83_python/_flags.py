@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The SM83 flag register: Z N H C in bits 7-4, bits 3-0 always zero."""
 
 from enum import IntFlag

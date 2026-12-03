@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Replay a MAME 0.285 trace of real Game Boy code on the core (validation.md rung 4).
 
 MAME is an emulator-derived detector (docs/mame-oracle.md). Real programs read I/O registers

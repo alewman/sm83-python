@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """HALT entry against the die model: one small simulation per scenario (validation.md rung 5).
 
 The mock SoC cannot wake a halted die (the interrupt latch that does it is clocked by a gated

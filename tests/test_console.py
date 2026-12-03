@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The command debugger and the ``python -m sm83_python`` runner."""
 
 import io

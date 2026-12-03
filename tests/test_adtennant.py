@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 1, second detector: adtennant ``sm83-test-data`` v2 (registers and RAM only).
 
 Provenance unknown (validation.md): the generator is not stated, so this is a detector of last

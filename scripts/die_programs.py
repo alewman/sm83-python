@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Generate the rung 5 test ROM: every opcode, both paths, run identically on the die model and
 on the core (docs/validation.md).
 

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Run SingleStepTests ``sm83`` cases against the core (validation.md rung 1).
 
 Each case gives initial and final registers, sparse RAM and one ``[address, data, "rwm"]``

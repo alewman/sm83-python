@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Run a Game Boy ROM on the core in the minimal harness: ``python -m sm83_python``.
 
     python -m sm83_python cpu_instrs/individual/01-special.gb

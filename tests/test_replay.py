@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The MAME replay engine on hand-built traces, and end to end when MAME is installed.
 
 The unit tests build MAME-format lines for tiny programs so each rule of the replay is checked

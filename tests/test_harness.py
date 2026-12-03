@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The minimal harness itself: memory map, serial port, DIV, stop conditions."""
 
 from sm83_python.harness import SERIAL_CYCLES, Harness, post_boot_state

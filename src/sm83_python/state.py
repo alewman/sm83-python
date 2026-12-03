@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Immutable values for capturing and restoring SM83 processor state."""
 
 from dataclasses import dataclass

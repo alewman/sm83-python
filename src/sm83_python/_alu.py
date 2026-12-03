@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Arithmetic and logic: the eight A-register ALU operations, INC/DEC, 16-bit adds, DAA.
 
 Flags are Z N H C in F bits 7-4 (Pan Docs CPU_Instruction_Set.md; GBCTR's per-instruction

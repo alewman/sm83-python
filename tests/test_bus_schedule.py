@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 0: the core's bus schedule equals GBCTR's, for every opcode and both paths.
 
 ``tests/gbctr_timing.json`` (generated from the pinned GBCTR source by

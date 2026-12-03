@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The generated opcode table agrees with its sources and with the decode rules."""
 
 import json

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Dependency-free execution control and structured debugging records.
 
 ``DebugSession`` drives an existing CPU (any object with ``step()`` and ``capture_state()``)

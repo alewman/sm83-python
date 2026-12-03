@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Compare the core's bus with Gekkio's VHDL SM83, cycle for cycle (validation.md rung 5).
 
 Builds the all-opcodes ROM (scripts/die_programs.py), runs it on the core behind a model of

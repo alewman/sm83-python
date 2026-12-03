@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """A minimal host that is not a Game Boy: just enough board to run test ROMs on the core.
 
 Modelled on Gekkio's mock SoC (``gb-research/sm83-cpu-core/hdl/simulation/test_soc.vhd``),

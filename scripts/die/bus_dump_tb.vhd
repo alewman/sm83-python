@@ -1,3 +1,4 @@
+-- SPDX-License-Identifier: MIT OR Apache-2.0
 -- Testbench for Gekkio's VHDL SM83 (gb-research/sm83-cpu-core): run a ROM on the die model's
 -- mock SoC and write one CSV row per M-cycle: what the CPU drove on the bus, internal cycles
 -- included. The columns are
@@ -19,7 +20,7 @@
 -- mock SoC's boot stub, WRAM, HRAM and IF register. The run ends at an infinite JR, as there,
 -- or after `max_cycles` M-cycles.
 --
--- SPDX-License-Identifier: MIT OR Apache-2.0 (this file; the model it drives is Gekkio's)
+-- Licence: MIT OR Apache-2.0, as the SPDX line above (this file; the model it drives is Gekkio's)
 
 library ieee;
 use ieee.numeric_std.all;

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Side-effect-free SM83 disassembly, driven by the generated opcode table.
 
 Text follows GBCTR's mnemonics (``ADD n``, ``LDH (n),A``, ``RST 0x10``) with operands filled

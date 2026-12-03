@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Deterministic processor-boundary traces: JSON Lines I/O and incremental comparison.
 
 The schema is the family's (docs/trace-schema.md) with the SM83's units: ``m_cycles`` where

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Disassembly: known encodings, and every opcode decodes to the table's length."""
 
 import pytest
