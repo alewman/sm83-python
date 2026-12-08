@@ -52,10 +52,14 @@ DRIVERS = {
 # A logerror action silently drops lines past 14 values (found on the Z80
 # boards); 13 here. MAME 0.285's lr35902 state symbols are
 # A B C D E F H L PC SP IE IF IRQ CURPC GENPC CURFLAGS (no IME).
+# MAME's trace command always writes its disassembly to the trace file: that goes to
+# /dev/null, so only the registers (the logerror action, into error.log) reach the
+# disk. A boot ROM, when a maker's is given (handoff brief), is console firmware, run
+# and observed, never disassembled or read (Aubrey 2026-12-07).
 TRACE_LUA = """\
 local dbg = manager.machine.debugger
 dbg.visible_cpu = manager.machine.devices[":maincpu"]
-dbg:command('trace cpu.trace,,noloop,{logerror "%X %X %X %X %X %X %X %X %X %X %X %X %d\\\\n",\
+dbg:command('trace /dev/null,,noloop,{logerror "%X %X %X %X %X %X %X %X %X %X %X %X %d\\\\n",\
 pc,a,f,b,c,d,e,h,l,sp,ie,if,totalcycles}')
 dbg:command('wpset ff01,1,w,1,{logerror "SB %X %d\\\\n",wpdata,totalcycles; g}')
 dbg:command("go")

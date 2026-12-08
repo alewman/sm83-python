@@ -45,10 +45,16 @@ Write `trace.lua` in a fresh working directory:
 ```lua
 local dbg = manager.machine.debugger
 dbg.visible_cpu = manager.machine.devices[":maincpu"]
-dbg:command('trace cpu.trace,,noloop,{logerror "%X %X %X %X %X %X %X %X %X %X %X %X %d\n",pc,a,f,b,c,d,e,h,l,sp,ie,if,totalcycles}')
+dbg:command('trace /dev/null,,noloop,{logerror "%X %X %X %X %X %X %X %X %X %X %X %X %d\n",pc,a,f,b,c,d,e,h,l,sp,ie,if,totalcycles}')
 dbg:command('wpset ff01,1,w,1,{logerror "SB %X %d\n",wpdata,totalcycles; g}')
 dbg:command("go")
 ```
+
+The trace file itself (MAME's disassembly of each instruction) goes to /dev/null since
+2026-12-07, so no boot ROM's code is ever written out (a maker's boot ROM is console
+firmware, run and observed, never disassembled or read). The earlier run's `cpu.trace`
+(SameBoy's free boot ROM and blargg's test) was moved out of the repository unopened
+(/data/backup/firmware-traces-2026-12-07/sm83-python/).
 
 and run, from that directory, with the boot ROM at `roms/gameboy/dmg_boot.bin`
 and the cartridge copied in as `cart.gb`:
